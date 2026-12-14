@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./.github/assets/nova-anime.svg" width="100%" alt="NOVA universe, original Japanese anime inspired female mascot in a neon Tokyo night city">
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080914,45:35204f,100:080914&text=NOVA&fontSize=92&fontColor=F5EFFF&stroke=ff68b5&strokeWidth=1&animation=twinkling&desc=CODE%20%2F%20MUSIC%20%2F%20CULTURE&descAlignY=75&descSize=16" width="100%" alt="NOVA neon abstract header">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1900&pause=650&color=FF68B5&center=true&vCenter=true&width=760&lines=SOFTWARE+ENGINEERING+STUDENT;INDEPENDENT+HIP-HOP+ARTIST;BUILDING+FOR+CREATORS;CODE.+MUSIC.+CULTURE." alt="Animated NOVA introduction">
 
