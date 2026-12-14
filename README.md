@@ -1,138 +1,45 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:08090D,35:17191F,72:5B1018,100:08090D&text=NOVA&fontSize=100&fontColor=F4F0E8&fontAlignY=43&desc=BUILT%20FROM%20BARS%20%2F%20CODE%20%2F%20LATE%20NIGHTS&descSize=15&descColor=E6A3A3&descAlignY=67&animation=fadeIn" width="100%" alt="NOVA. Code, sound and late nights">
+<img src="./.github/assets/nova-cover.svg" width="100%" alt="NOVA. Sound, software, story.">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=17&duration=2600&pause=900&color=E35B62&center=true&vCenter=true&width=720&lines=INDEPENDENT+ARTIST.+SOFTWARE+ENGINEERING+STUDENT.;FROM+THE+BOOTH+TO+THE+BUILD.;WRITING+CODE.+WRITING+BARS.+MAKING+NOISE." alt="NOVA introduction">
+<br>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=AlphaOshyy&style=for-the-badge&color=17191F&label=VISITORS" alt="Profile visitors">
-  <img src="https://img.shields.io/github/followers/AlphaOshyy?style=for-the-badge&color=17191F&labelColor=5B1018&logo=github&label=FOLLOWERS" alt="GitHub followers">
-  <img src="https://img.shields.io/badge/BASED_IN-SRI_LANKA-17191F?style=for-the-badge&labelColor=5B1018" alt="Based in Sri Lanka">
-</p>
+<a href="https://www.youtube.com/@youngnova999"><img src="https://img.shields.io/badge/LISTEN-YouTube-f05b65?style=for-the-badge&logo=youtube&logoColor=white" alt="Listen on YouTube"></a>
+<a href="https://oshantanusha.me"><img src="https://img.shields.io/badge/EXPLORE-Portfolio-171318?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore portfolio"></a>
+<a href="https://www.linkedin.com/in/oshan-tanusha-661906356"><img src="https://img.shields.io/badge/CONNECT-LinkedIn-171318?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 
 </div>
 
----
-
-<div align="center">
-
-### SIDE A  /  THE ARTIST
-
-**OSHAN TANUSHA, known as NOVA**
-
-*Independent rapper. Creative mind. Builder.*
-
-Sri Lanka.
-
-</div>
-
-I move between two studios. One has a keyboard and a screen. The other has a mic, a beat, and a notebook full of ideas.
-
-As NOVA, I work on Sinhala rap, melodic vocals, covers, and my own sound. As a software engineering student, I build digital products, experiment with interfaces, and turn concepts into working projects.
-
-**The common thread is creation.**
-
----
-
-## 01. THE SOUND
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:17191F,50:5B1018,100:17191F&text=VOICE%20%2F%20RHYTHM%20%2F%20IDENTITY&fontSize=23&fontColor=F4F0E8&fontAlign=50&fontAlignY=55" width="100%" alt="Voice rhythm identity">
-
-</div>
-
-- **Artist name:** NOVA
-- **Sound:** Sinhala rap, soft rap, melodic rap, and vocal-driven hip-hop.
-- **Focus:** Writing, recording, beat-making, and developing an individual sound.
-- **Artist channels:** [YouTube](https://www.youtube.com/@youngnova999) · [TikTok](https://www.tiktok.com/@yngnovaa) · [Instagram](https://www.instagram.com/oshyynova/)
-
-<div align="center">
-  <a href="https://www.youtube.com/@youngnova999">
-    <img src="https://img.shields.io/badge/ENTER_THE_NOVA_CHANNEL-YouTube-9B202A?style=for-the-badge&logo=youtube&logoColor=white" alt="NOVA YouTube channel">
-  </a>
-</div>
-
----
-
-## 02. SIDE B  /  THE BUILDER
-
-I'm studying Software Engineering at NIBM and building projects around music, communities, and interactive experiences.
-
-**Current focus**
-
-- Developing web applications and practical software projects.
-- Exploring audio analysis and music technology.
-- Improving JavaScript, Java, C#, and SQL.
-- Learning more about product design and iOS development.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,java,cs,mysql,git,github,arduino,vscode&theme=dark&perline=10" alt="Development tools and technologies">
-
-</div>
-
-| Studio desk | Current tools |
-|:--|:--|
-| Frontend | HTML, CSS, JavaScript |
-| Programming | Java, C# |
-| Database | SQL, MySQL |
-| Hardware | Arduino, sensors |
-| Workflow | Git, GitHub, VS Code |
-| Exploring | iOS development, audio technology |
-
----
-
-## 03. THE PROJECT CRATES
-
-Selected builds from the engineering side.
+<br>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 
-<h3>01 / MusicLink</h3>
+### OSHAN TANUSHA / NOVA
 
-<img src="https://img.shields.io/badge/MUSIC_TECH-5B1018?style=flat-square" alt="Music technology">
+Software engineering student. Independent recording artist. Digital creator.
 
-An independent music collaboration concept focused on artist discovery, audio analysis, and connecting creators.
+I work across two disciplines: building software and making music. I care about the details behind both, from how an interface feels to how a vocal sits inside a beat.
 
-<a href="https://github.com/AlphaOshyy/musiclink">OPEN REPOSITORY ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>02 / BLVND Arena</h3>
-
-<img src="https://img.shields.io/badge/WEB_EXPERIENCE-5B1018?style=flat-square" alt="Web experience">
-
-A digital home for a gaming arena and community in Galle, built around a bold gaming identity.
-
-<a href="https://github.com/AlphaOshyy/BLVND-Arena">OPEN REPOSITORY ↗</a>
+Based in Sri Lanka. Currently studying Software Engineering at NIBM.
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="42%" valign="top">
 
-<h3>03 / NYX</h3>
+### THE CREATIVE DNA
 
-<img src="https://img.shields.io/badge/CREATIVE_TECH-5B1018?style=flat-square" alt="Creative technology">
+`01`  SOUND
 
-An Arduino desktop companion concept exploring sensors, interaction, and expressive hardware.
+Sinhala rap, melodic vocals, songwriting, recording and beat-making.
 
-<a href="https://github.com/AlphaOshyy/Nyx">OPEN REPOSITORY ↗</a>
+`02`  SOFTWARE
 
-</td>
-<td width="50%" valign="top">
+Web development, programming fundamentals, product thinking and experimentation.
 
-<h3>04 / NOVA Portfolio</h3>
+`03`  DIRECTION
 
-<img src="https://img.shields.io/badge/ARTIST_IDENTITY-5B1018?style=flat-square" alt="Artist identity">
-
-A personal space for my music identity, visual direction, and creative work.
-
-<a href="https://github.com/AlphaOshyy/Nova">OPEN REPOSITORY ↗</a>
+Artist identity, digital experiences and creative projects built with a clear point of view.
 
 </td>
 </tr>
@@ -140,67 +47,168 @@ A personal space for my music identity, visual direction, and creative work.
 
 ---
 
-## 04. THE WORK IN PROGRESS
+## 01 / SELECTED WORK
+
+A few things I've been building. Each project has a different problem, audience and visual language.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>MusicLink</h3>
+
+<sub> MUSIC TECHNOLOGY / COLLABORATION </sub>
+
+An independent music platform concept focused on artist discovery, collaboration and browser-based audio analysis.
+
+<a href="https://github.com/AlphaOshyy/musiclinkFinal">VIEW PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>BLVND Arena</h3>
+
+<sub> BRAND EXPERIENCE / WEB DEVELOPMENT </sub>
+
+A digital experience for a gaming arena in Galle, shaped around gaming culture, strong visual identity and a clear customer journey.
+
+<a href="https://github.com/AlphaOshyy/BLVND-Arena">VIEW PROJECT ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>NOVA</h3>
+
+<sub> ARTIST IDENTITY / DIGITAL PORTFOLIO </sub>
+
+My artist space for music, visual identity and creative work. A digital home for the NOVA project.
+
+<a href="https://github.com/AlphaOshyy/Nova">VIEW PROJECT ↗</a> · <a href="https://oshantanusha.me">LIVE SITE ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>NYX</h3>
+
+<sub> CREATIVE TECHNOLOGY / ARDUINO </sub>
+
+An experimental desktop companion concept exploring hardware interaction, sensors and software.
+
+<a href="https://github.com/AlphaOshyy/Nyx">VIEW PROJECT ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>DH Wave Audio</h3>
+
+<sub> MUSIC / DIGITAL PRESENCE </sub>
+
+A web project for an audio studio, built around its identity and the Sinhala hip-hop and contemporary music scene.
+
+<a href="https://github.com/AlphaOshyy/DH-Wave-Music">VIEW PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>More experiments</h3>
+
+<sub> WEB / PRODUCT / INTERACTION </sub>
+
+I also build websites and prototypes for brands, creators and small businesses. My repositories show the experiments and iterations behind the work.
+
+<a href="https://github.com/AlphaOshyy?tab=repositories">BROWSE ALL REPOSITORIES ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 02 / THE TOOLKIT
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:08090D,50:27232A,100:5B1018&text=ALWAYS%20IN%20THE%20MAKING&fontSize=24&fontColor=F4F0E8&fontAlignY=55" width="100%" alt="Always in the making">
+<img src="https://skillicons.dev/icons?i=html,css,js,java,cs,mysql,git,github,arduino,vscode&theme=dark&perline=10" alt="HTML, CSS, JavaScript, Java, C sharp, MySQL, Git, GitHub, Arduino and VS Code">
 
 </div>
 
-| Current chapter | Direction |
+| Area | Working with |
 |:--|:--|
-| MusicLink | Audio intelligence and independent artist collaboration |
-| NOVA | Developing my sound and artist identity |
-| Software Engineering | Building stronger foundations through real projects |
-| Home studio | Vocal recording and beat production |
+| Web | HTML, CSS, JavaScript |
+| Programming | Java, C# |
+| Data | SQL, MySQL |
+| Hardware | Arduino, sensors |
+| Workflow | Git, GitHub, VS Code |
+| Exploring | iOS development, audio technology, product design |
 
 ---
 
-## 05. GITHUB / THE RECEIPTS
+## 03 / CURRENT FREQUENCY
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**IN THE CODE EDITOR**
+
+- Developing MusicLink and exploring music-focused software.
+- Building practical web experiences.
+- Strengthening software engineering foundations.
+- Exploring iOS development.
+
+</td>
+<td width="50%" valign="top">
+
+**IN THE STUDIO**
+
+- Developing the NOVA sound.
+- Writing and recording vocals.
+- Working on melodic rap and Sinhala hip-hop.
+- Learning beat production and home-studio workflows.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 04 / GITHUB, NO FILTER
 
 <div align="center">
 
 <a href="https://github.com/AlphaOshyy">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=AlphaOshyy&show_icons=true&hide_border=true&bg_color=0D0D10&title_color=E35B62&icon_color=E35B62&text_color=E8E4DE&rank_icon=github" alt="NOVA GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlphaOshyy&show_icons=true&hide_border=true&bg_color=09090b&title_color=f05b65&icon_color=f05b65&text_color=e7dfe0&rank_icon=github" alt="GitHub contribution statistics">
 </a>
 <a href="https://github.com/AlphaOshyy">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlphaOshyy&layout=compact&hide_border=true&bg_color=0D0D10&title_color=E35B62&text_color=E8E4DE" alt="Most used programming languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlphaOshyy&layout=compact&hide_border=true&bg_color=09090b&title_color=f05b65&text_color=e7dfe0" alt="Most used languages">
 </a>
 
 <br>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=AlphaOshyy&hide_border=true&background=0D0D10&ring=E35B62&fire=E35B62&currStreakLabel=E35B62&sideLabels=E8E4DE&dates=929292" alt="GitHub contribution streak">
-
-<br>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AlphaOshyy&bg_color=0D0D10&color=E8E4DE&line=E35B62&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution graph">
-
-<br>
-
-<a href="https://github-profile-trophy.vercel.app/?username=AlphaOshyy&theme=darkhub&no-frame=true&no-bg=true&column=6">
-  <img src="https://github-profile-trophy.vercel.app/?username=AlphaOshyy&theme=darkhub&no-frame=true&no-bg=true&column=6" alt="GitHub profile trophies">
-</a>
+<img width="92%" src="https://streak-stats.demolab.com?user=AlphaOshyy&hide_border=true&background=09090b&ring=f05b65&fire=f05b65&currStreakLabel=f05b65&sideLabels=e7dfe0&dates=999094" alt="GitHub contribution streak">
 
 </div>
 
 ---
 
-## 06. THE FREQUENCIES / FIND ME
+## 05 / OUTSIDE THE REPOSITORIES
 
 <div align="center">
 
-<a href="https://github.com/AlphaOshyy"><img src="https://img.shields.io/badge/GITHUB-17191F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://lk.linkedin.com/in/oshan-tanusha-661906356"><img src="https://img.shields.io/badge/LINKEDIN-17191F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/oshyynova/"><img src="https://img.shields.io/badge/INSTAGRAM-5B1018?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.youtube.com/@youngnova999"><img src="https://img.shields.io/badge/YOUTUBE-5B1018?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="https://www.tiktok.com/@yngnovaa"><img src="https://img.shields.io/badge/TIKTOK-17191F?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
-<a href="https://oshantanusha.me"><img src="https://img.shields.io/badge/PORTFOLIO-17191F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal portfolio"></a>
+<a href="https://www.youtube.com/@youngnova999"><img src="https://img.shields.io/badge/YOUTUBE-NOVA-f05b65?style=for-the-badge&logo=youtube&logoColor=white" alt="NOVA on YouTube"></a>
+<a href="https://www.instagram.com/oshyynova/"><img src="https://img.shields.io/badge/INSTAGRAM-ARTIST-171318?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://www.tiktok.com/@yngnovaa"><img src="https://img.shields.io/badge/TIKTOK-MUSIC-171318?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+<a href="https://www.linkedin.com/in/oshan-tanusha-661906356"><img src="https://img.shields.io/badge/LINKEDIN-PROFESSIONAL-171318?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://oshantanusha.me"><img src="https://img.shields.io/badge/WEBSITE-OSHANTANUSHA.ME-171318?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website"></a>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=170&section=footer&color=0:08090D,45:5B1018,100:08090D&text=NOVA&fontSize=54&fontColor=F4F0E8&fontAlignY=55&desc=MAKE%20SOMETHING%20THAT%20SOUNDS%20LIKE%20YOU.&descSize=12&descColor=E6A3A3&descAlignY=78" width="100%" alt="NOVA footer">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:09090b,55:351019,100:09090b&text=MAKE%20IT%20MEAN%20SOMETHING.&fontSize=25&fontColor=F4F0E8&fontAlignY=58" width="100%" alt="Make it mean something">
+
+<sub>Independent by design. Still becoming.</sub>
 
 </div>
-
-<p align="center"><sub>Independent by nature. Under construction by choice.</sub></p>
