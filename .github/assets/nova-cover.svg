@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+<title id="title">NOVA. Independent by design.</title>
+<desc id="desc">A dark editorial cover combining a red sound waveform, a technical grid, and the NOVA wordmark.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09090b"/><stop offset=".58" stop-color="#171318"/><stop offset="1" stop-color="#350d16"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#711d2b"/><stop offset=".5" stop-color="#f05b65"/><stop offset="1" stop-color="#8e2636"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#a92d43" stop-opacity=".45"/><stop offset="1" stop-color="#a92d43" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="36"/></filter>
+</defs>
+<rect width="1200" height="460" fill="url(#bg)"/>
+<rect width="1200" height="460" fill="url(#grid)"/>
+<ellipse cx="930" cy="230" rx="340" ry="250" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 355 C180 310 250 410 420 360 S700 290 850 350 S1060 420 1200 330" fill="none" stroke="#f05b65" stroke-opacity=".22" stroke-width="2"/>
+<g fill="none" stroke="url(#red)" stroke-linecap="round">
+<path d="M680 230h28l10-20 13 55 15-104 17 145 17-183 18 213 18-158 16 105 14-61 15 28h28" stroke-width="4"/>
+<path d="M680 280h28l10-10 13 24 15-44 17 67 17-92 18 112 18-80 16 52 14-32 15 16h28" stroke-width="2" opacity=".45"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="72" y="78" fill="#f05b65" font-size="14" font-weight="700" letter-spacing="5">INDEPENDENT CREATIVE / SRI LANKA</text>
+<text x="62" y="252" fill="#f4f0e8" font-size="172" font-weight="900" letter-spacing="-12">NOVA</text>
+<text x="76" y="302" fill="#e7dfe0" font-size="19" letter-spacing="5">SOUND  /  SOFTWARE  /  STORY</text>
+<text x="78" y="390" fill="#a9a1a3" font-size="12" letter-spacing="3">OSHAN TANUSHA</text>
+<text x="1120" y="78" text-anchor="end" fill="#c9bfc1" font-size="12" letter-spacing="3">EST. IN THE MAKING</text>
+<text x="1120" y="414" text-anchor="end" fill="#f05b65" font-size="12" letter-spacing="3">01 — CREATE WITHOUT PERMISSION</text>
+</g>
+<path d="M72 330H1128" stroke="#f4f0e8" stroke-opacity=".22"/>
+<circle cx="1128" cy="330" r="4" fill="#f05b65"/>
+</svg>
